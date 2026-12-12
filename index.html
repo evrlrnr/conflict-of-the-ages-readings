@@ -7,20 +7,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:#FFF7ED;
-  --peach:#FFEDD5;
-  --peach-soft:#FDEAD7;
-  --card:#FFFBF5;
-  --ink:#292019;
-  --ink-soft:#6B5D4F;
-  --ink-faint:#8A7A68;
-  --terra:#C2410C;
-  --terra-dark:#9A3412;
-  --amber:#D97706;
-  --amber-light:#F59E0B;
-  --border:rgba(41,32,25,.12);
-  --shadow:0 4px 20px rgba(41,32,25,.08);
-  --shadow-lg:0 10px 36px rgba(41,32,25,.12);
+  --cream:#F0F6FF;
+  --peach:#DBEAFE;
+  --peach-soft:#E0ECFF;
+  --card:#FFFFFF;
+  --ink:#0F172A;
+  --ink-soft:#475569;
+  --ink-faint:#64748B;
+  --terra:#1D4ED8;
+  --terra-dark:#1E3A8A;
+  --amber:#0284C7;
+  --amber-light:#38BDF8;
+  --border:rgba(15,23,42,.12);
+  --shadow:0 4px 20px rgba(15,23,42,.08);
+  --shadow-lg:0 10px 36px rgba(15,23,42,.12);
   --radius:20px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -37,18 +37,18 @@ body{
 .band-inner{max-width:1200px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
 /* Header */
 .hero{
-  background:linear-gradient(120deg,#9A3412 0%,#C2410C 45%,#D97706 78%,#EA580C 100%);
+  background:linear-gradient(120deg,#1E3A8A 0%,#1D4ED8 45%,#0284C7 78%,#0EA5E9 100%);
   color:#fff;
   padding:clamp(36px,6vw,64px) 0 clamp(28px,4vw,44px);
 }
 .hero-inner{display:flex;flex-direction:column;gap:14px}
-.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#FFEDD5;font-weight:600}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#DBEAFE;font-weight:600}
 .hero h1{
   font-family:'Cormorant Garamond',Georgia,serif;
   font-size:clamp(2.4rem,5.5vw,4rem);
   line-height:1.02;font-weight:600;letter-spacing:.01em;
 }
-.hero p{max-width:760px;color:#FFF7ED;font-weight:300;font-size:clamp(1rem,1.6vw,1.15rem)}
+.hero p{max-width:760px;color:#F0F6FF;font-weight:300;font-size:clamp(1rem,1.6vw,1.15rem)}
 .hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
 .pill{
   background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
@@ -75,8 +75,8 @@ body{
   width:100%;padding:13px 42px 13px 16px;font-family:inherit;font-size:1rem;
   border:2px solid var(--border);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer;appearance:none;
 }
-.field select:hover{border-color:#E7A87A}
-.field select:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px rgba(194,65,12,.16)}
+.field select:hover{border-color:#93C5FD}
+.field select:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px rgba(29,78,216,.16)}
 .field{position:relative}
 .field::after{content:'▾';position:absolute;right:16px;bottom:14px;font-size:.72rem;color:var(--ink-soft);pointer-events:none}
 .btn{
@@ -84,20 +84,20 @@ body{
   transition:transform .15s ease,background .15s ease,box-shadow .15s ease;
 }
 .btn-primary{background:var(--ink);color:#fff}
-.btn-primary:hover{background:#3F2E22;transform:translateY(-1px)}
+.btn-primary:hover{background:#1E293B;transform:translateY(-1px)}
 .btn-ghost{background:#fff;border:2px solid var(--border);color:var(--ink)}
-.btn-ghost:hover{border-color:#E7A87A}
+.btn-ghost:hover{border-color:#93C5FD}
 .btn:disabled{opacity:.38;cursor:not-allowed;transform:none}
 /* Reading */
 .reading-band{background:var(--cream);padding:26px 0 10px}
 .reading-card{background:var(--card);border:1px solid var(--border);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg)}
 .reading-head{
-  background:linear-gradient(120deg,#292019,#4A3527);
+  background:linear-gradient(120deg,#0F172A,#1E3A8A);
   color:#fff;padding:26px clamp(20px,4vw,36px);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start;
 }
-.reading-category{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#FDBA74;font-weight:600;margin-bottom:8px}
+.reading-category{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#93C5FD;font-weight:600;margin-bottom:8px}
 .reading-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.08;font-weight:600}
-.reading-date{font-size:.92rem;color:#FFEDD5;white-space:nowrap;padding-top:8px}
+.reading-date{font-size:.92rem;color:#DBEAFE;white-space:nowrap;padding-top:8px}
 .gospel-grid{
   display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
   padding:24px clamp(18px,3.5vw,32px) 8px;
@@ -108,7 +108,7 @@ body{
   background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px;min-height:148px;
   display:flex;flex-direction:column;gap:8px;
 }
-.gospel-card.empty{opacity:.62;background:#FFF7ED}
+.gospel-card.empty{opacity:.62;background:#F0F6FF}
 .gospel-name{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);font-weight:700}
 .gospel-ref{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;line-height:1.15;font-weight:600}
 .gospel-link{margin-top:auto;color:var(--terra);text-decoration:none;font-weight:600;font-size:.92rem}
@@ -120,14 +120,14 @@ body{
 }
 .progress-wrap{flex:1;min-width:220px}
 .progress-top{display:flex;justify-content:space-between;font-size:.86rem;color:var(--ink-soft);margin-bottom:8px}
-.progress-track{height:10px;background:#FDEAD7;border-radius:999px;overflow:hidden}
+.progress-track{height:10px;background:#E0ECFF;border-radius:999px;overflow:hidden}
 .progress-fill{height:100%;background:linear-gradient(90deg,var(--terra),var(--amber));border-radius:999px;transition:width .3s ease}
 .nav-btns{display:flex;gap:10px}
 .leap-note{padding:0 clamp(18px,3.5vw,32px) 22px;color:var(--ink-soft);font-size:.9rem}
 /* Footer */
-.footer-band{background:#292019;color:#FFEDD5;padding:22px 0 26px;margin-top:22px}
+.footer-band{background:#0F172A;color:#DBEAFE;padding:22px 0 26px;margin-top:22px}
 .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem}
-.footer-inner a{color:#FDBA74}
+.footer-inner a{color:#93C5FD}
 @keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
 .fade{animation:fadeIn .35s ease-out}
 </style>
